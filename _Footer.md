@@ -1,0 +1,1 @@
+"Marvel's The Avengers" redirects here. For the original comic book characters, see [Avengers (comics)] For other uses, see [Avenger (disambiguation).
